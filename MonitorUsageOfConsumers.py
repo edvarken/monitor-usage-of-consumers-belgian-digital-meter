@@ -1,12 +1,12 @@
 # NOTE: transfer this python script to the raspberry pi, in order for Rpi.GPIO module to be usable
 
-# I used code from below source to read the P1 port of the Digital Meter:
+# I used code from the following source to read the P1 port of the digital meter:
 # http://gejanssen.com/howto/Slimme-meter-uitlezen/#mozTocId71758
-# I gained insights in the output of this P1 port from following source:
+# I gained insights into the output of the P1 port from following source:
 # https://jensd.be/1205/linux/data-lezen-van-de-belgische-digitale-meter-met-de-p1-poort
 
 # Take a look at these references:
-#  OpbouwTelegramP1.png reference from 'Fluvius installateurs pdf', and GPIO_BOARDnumbers.png
+#  OpbouwTelegramP1.png reference from 'Fluvius installateurs pdf', and GPIO_BOARDvsBCM.png
 
 import sys
 import serial  # todo: pip3 install pyserial on raspberry pi
